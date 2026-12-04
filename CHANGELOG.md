@@ -1,5 +1,7 @@
 ### Security
-- Updated versions of vulnerable packages (brace-expansion - [CVE-2026-102276](https://www.cve.org/CVERecord?id=CVE-2026-102276), [CVE-2026-102277](https://www.cve.org/CVERecord?id=CVE-2026-102277), [CVE-2026-102278](https://www.cve.org/CVERecord?id=CVE-2026-102278), follow-redirects - [CVE-2026-111755](https://www.cve.org/CVERecord?id=CVE-2026-111755), [CVE-2026-111756](https://www.cve.org/CVERecord?id=CVE-2026-111756), [CVE-2026-116689](https://www.cve.org/CVERecord?id=CVE-2026-116689), glob - [CVE-2026-118773](https://www.cve.org/CVERecord?id=CVE-2026-118773)).
+- Updated versions of vulnerable packages (follow-redirects - [CVE-2026-111755](https://www.cve.org/CVERecord?id=CVE-2026-111755), [CVE-2026-111756](https://www.cve.org/CVERecord?id=CVE-2026-111756), [CVE-2026-116689](https://www.cve.org/CVERecord?id=CVE-2026-116689)).
+### Changed
+- `@reportportal/client-javascript` bumped to version `5.6.1`.
 
 ## [5.3.1] - 2026-09-15
 ### Changed
