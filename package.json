@@ -28,7 +28,7 @@
     "/build"
   ],
   "dependencies": {
-    "@reportportal/client-javascript": "~5.6.0"
+    "@reportportal/client-javascript": "~5.6.1"
   },
   "devDependencies": {
     "@swc/core": "^1.15.11",
